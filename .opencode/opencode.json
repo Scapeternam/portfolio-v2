@@ -1,5 +1,17 @@
 {
   "plugin": [
     ".opencode/plugins/graphify.js"
+  ],
+  "policies": [
+    { "action": "mcp.use", "resource": "*", "effect": "deny" },
+    { "action": "mcp.use", "resource": "chamber-bridge", "effect": "allow" },
+    { "action": "mcp.use", "resource": "cg", "effect": "allow" },
+    { "action": "mcp.use", "resource": "context7", "effect": "allow" },
+    { "action": "mcp.use", "resource": "github", "effect": "allow" },
+    { "action": "mcp.use", "resource": "hermeschamber", "effect": "allow" },
+    { "action": "mcp.use", "resource": "hindsight", "effect": "allow" },
+    { "action": "mcp.use", "resource": "playwright", "effect": "allow" },
+    { "action": "mcp.use", "resource": "pplx", "effect": "allow" },
+    { "action": "mcp.use", "resource": "vercel", "effect": "allow" }
   ]
 }
